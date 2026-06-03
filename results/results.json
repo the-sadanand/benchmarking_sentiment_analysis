@@ -1,0 +1,74 @@
+{
+  "zero_shot": {
+    "accuracy": 0.6908,
+    "macro_f1": 0.6677,
+    "median_latency_ms": 116.845,
+    "p99_latency_ms": 249.8806,
+    "peak_gpu_memory_mb": 792.94
+  },
+  "few_shot": {
+    "k_2": {
+      "accuracy": 0.8652,
+      "macro_f1": 0.8108,
+      "median_latency_ms": 60.0672,
+      "p99_latency_ms": 151.9997
+    },
+    "k_4": {
+      "accuracy": 0.8637,
+      "macro_f1": 0.8201,
+      "median_latency_ms": 62.4948,
+      "p99_latency_ms": 157.7207
+    },
+    "k_8": {
+      "accuracy": 0.3306,
+      "macro_f1": 0.2836,
+      "median_latency_ms": 63.8568,
+      "p99_latency_ms": 147.539
+    },
+    "k_16": {
+      "accuracy": 0.212,
+      "macro_f1": 0.0875,
+      "median_latency_ms": 64.561,
+      "p99_latency_ms": 80.2289
+    },
+    "peak_gpu_memory_mb": 603.61,
+    "sensitivity_k_8": {
+      "accuracy_mean": 0.4691,
+      "accuracy_std": 0.252
+    }
+  },
+  "fine_tuned": {
+    "training_time_minutes": 34.01,
+    "peak_training_gpu_memory_mb": 1713.43,
+    "evaluation": {
+      "accuracy": 0.9459,
+      "macro_f1": 0.9461
+    },
+    "inference_bs_1": {
+      "median_latency_ms": 13.6191,
+      "p99_latency_ms": 18.1075
+    },
+    "inference_bs_128": {
+      "median_latency_ms": 0.1083,
+      "p99_latency_ms": 0.3011
+    },
+    "peak_inference_gpu_memory_mb": 1232.83,
+    "data_efficiency": {
+      "n_100": {
+        "accuracy": 0.25
+      },
+      "n_500": {
+        "accuracy": 0.6638
+      },
+      "n_2000": {
+        "accuracy": 0.8821
+      },
+      "n_10000": {
+        "accuracy": 0.9128
+      },
+      "n_120000": {
+        "accuracy": 0.9467
+      }
+    }
+  }
+}
