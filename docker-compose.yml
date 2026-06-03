@@ -1,0 +1,26 @@
+
+services:
+  benchmark:
+    build: .
+    image: benchmark_nlp:latest
+    container_name: nlp_benchmark
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./results:/app/results
+      - ./logs:/app/logs
+      - hf_cache:/app/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  hf_cache:
+    driver: local
